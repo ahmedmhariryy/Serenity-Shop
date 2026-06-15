@@ -1,0 +1,69 @@
+{
+  "orders": [
+    {
+      "id": "ORD-1778591772717",
+      "userId": "sanaaelshafae283@gmail.com",
+      "items": [
+        {
+          "productId": 2,
+          "title": "Eyeshadow Palette with Mirror",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+          "price": 19.99,
+          "quantity": 1
+        },
+        {
+          "productId": 13,
+          "title": "Bedside Table African Cherry",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
+          "price": 299.99,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 319.98,
+      "shipping": 24.99,
+      "tax": 25.5984,
+      "total": 370.56840000000005,
+      "shippingOption": "Overnight Shipping (1 day)",
+      "address": {
+        "name": "Sanaa Amer Ali",
+        "email": "sanaaelshafae283@gmail.com",
+        "phone": "01128293906",
+        "address": "Egypt",
+        "city": "Fayoum",
+        "state": ""
+      },
+      "status": "pending",
+      "createdAt": "2026-05-12T13:16:12.717Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "1778590641365",
+      "name": "Sanaa Amer Ali Ali Ahmed",
+      "email": "sa3375@fayoum.edu.eg",
+      "password": "$2b$10$iNKPUwL.TvXpbN09BpVjrechIu2wKFTuxmz269Y9ls.E8kWvRptKW",
+      "createdAt": "2026-05-12T12:57:21.365Z"
+    },
+    {
+      "id": "1778591700560",
+      "name": "Sanaa Amer Ali",
+      "email": "sanaaelshafae283@gmail.com",
+      "password": "$2b$10$yngAyqCYgxRjrnBhirK0vuC9CQOwvl.W3kcdI0KMCrvB/jjT/oJee",
+      "createdAt": "2026-05-12T13:15:00.560Z"
+    }
+  ],
+  "wishlist": [
+    {
+      "userId": "sanaaelshafae283@gmail.com",
+      "productIds": [
+        1
+      ]
+    }
+  ],
+  "cart": [
+    {
+      "userId": "sanaaelshafae283@gmail.com",
+      "items": []
+    }
+  ]
+}
